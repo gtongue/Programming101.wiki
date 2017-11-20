@@ -7,3 +7,6 @@ Welcome to the Programming101 wiki!
   - `User show page with progress`
   - `Search challenges`
 * [Component Hierarchy](https://github.com/gtongue/Programming101/wiki/Component-Hierarchy)
+* [Routes](https://github.com/gtongue/Programming101/wiki/State-Shape)
+* [Schema](https://github.com/gtongue/Programming101/wiki/Schema)
+* [Schema](https://github.com/gtongue/Programming101/wiki/Routes)
