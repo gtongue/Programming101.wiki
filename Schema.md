@@ -28,6 +28,20 @@
 | `name`            | string    | not null, indexed         |
 
 
+## `tags`
+| column name       | data type | details                   |
+|:------------------|:---------:|:--------------------------|
+| `id`              | integer   | not null, primary key     |
+| `string`          | string    | not null, indexed         |
+
+## `tags-join`
+| column name       | data type | details                   |
+|:------------------|:---------:|:--------------------------|
+| `id`              | integer   | not null, primary key     |
+| `challenge_id`    | integer   | not null, indexed         |
+| `tag_id`          | integer   | not null, indexed         |
+
+
 ## `completed_challenge`
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
