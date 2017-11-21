@@ -1,4 +1,5 @@
 ## Routes
+- `/` - Dashboard / root
 - `/login`
 - `/signup`
 - `/challenges` - All challenges
